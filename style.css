@@ -1,0 +1,132 @@
+/* --- Styling Dasar dan Reset --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #b6f0ff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- Header Styling --- */
+.site-header {
+    background-color: #64a3d6; /* Warna pink muda */
+    color: white;
+    padding: 1rem 5%;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: 600;
+}
+
+/* --- Main Content & Product Listing --- */
+.main-content {
+    padding: 2rem 5%;
+}
+
+h2 {
+    color: #ffffff; /* Warna pink cerah */
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.product-listing {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+/* --- Product Card Styling --- */
+.product-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    max-width: 350px;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-image-wrapper img {
+    width: 100%;
+    height: 250px; /* Ukuran gambar yang konsisten */
+    object-fit: cover; /* Memastikan gambar pas tanpa merusak rasio */
+    display: block;
+}
+
+.product-details {
+    padding: 1.5rem;
+}
+
+.product-details h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.price {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #000000; /* Hot pink */
+    margin: 0.5rem 0;
+}
+
+.description {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.buy-button {
+    background-color: #65b3bd;
+    color: white;
+    border: none;
+    padding: 0.75rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.buy-button:hover {
+    background-color: #000000;
+}
+
+/* --- Footer Styling --- */
+footer {
+    text-align: center;
+    padding: 1.5rem 0;
+    background-color: #50b9e2;
+    color: white;
+    margin-top: 2rem;
+}
+
+/* --- Responsif Dasar --- */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    nav a {
+        margin: 0 0.5rem;
+    }
+}
